@@ -1,0 +1,9 @@
+/* 📡 Signals → https://194-242-56-10.sslip.io/m/gh */
+/* global CSS with CJK font fallback */
+.font-sans {
+  font-family: 'DM Sans', 'Noto Sans SC', system-ui, sans-serif;
+}
+
+.font-mono {
+  font-family: 'DM Mono', monospace;
+}
